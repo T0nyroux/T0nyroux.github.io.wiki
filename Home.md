@@ -3,5 +3,7 @@ The game is nowhere near complete yet, but as a personal project that I'm very p
 
 Besides that, I just hope you can enjoy what _has_ been completed, and if there are ideas or suggestions or even if there's some way you'd like to contribute directly, I'm all for it.
 
+_P.S. Please leave the rat alone, it's not that hard._
+
 -Tony Rito
 (tonyrouxrito@yahoo.com)
